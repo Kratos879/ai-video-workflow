@@ -1,0 +1,16 @@
+node_modules/
+out/
+.remotion/
+dist/
+*.tsbuildinfo
+.DS_Store
+
+build/
+
+# 本地试听与备份
+配音试听/
+voice/backup_edge/
+voice/segments.v1.json
+voice/jianying/*
+!voice/jianying/新闻女声_v2.wav
+__pycache__/
